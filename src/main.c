@@ -8,3 +8,4 @@ int main() {
     argos_run();
     return 0;
 }
+// argos device registration logic
