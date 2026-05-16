@@ -6,3 +6,4 @@ Contact ops team for credentials.
 
 ## Admin Page
 Admin page is accessible only from internal network.
+# changelog v0.1.1
