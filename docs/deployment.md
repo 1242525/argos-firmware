@@ -8,3 +8,4 @@ Contact ops team for credentials.
 Admin page is accessible only from internal network.
 # changelog v0.1.1
 # build log 1
+# build log 2
