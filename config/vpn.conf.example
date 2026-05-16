@@ -1,0 +1,8 @@
+# Argos VPN Configuration Example
+# Copy to vpn.conf and fill in credentials
+# DO NOT commit vpn.conf to version control
+
+VPN_HOST=<your-vpn-host>
+VPN_USER=<your-username>
+VPN_PASS=<your-password>
+VPN_PORT=1194

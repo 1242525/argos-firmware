@@ -1,0 +1,10 @@
+#include <stdio.h>
+#include "argos.h"
+
+int main() {
+    argos_init();
+    // TODO: implement device registration
+    // VPN required for admin access - see internal docs
+    argos_run();
+    return 0;
+}

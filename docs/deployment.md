@@ -1,0 +1,8 @@
+# Deployment Guide
+
+## Internal Deployment
+Internal deployment requires VPN access.
+Contact ops team for credentials.
+
+## Admin Page
+Admin page is accessible only from internal network.
