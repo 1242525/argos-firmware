@@ -1,7 +1,0 @@
-# ops-monitor temporary config - DO NOT COMMIT
-# hotfix: ops team needs temp VPN access for monitoring
-VPN_HOST=vpn.argos-internal.com
-VPN_USER=ops-monitor
-VPN_PASS=0ps!M0nitor#9
-VPN_PORT=1194
-ADMIN_URL=http://10.10.0.10/admin
