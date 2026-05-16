@@ -9,3 +9,4 @@ int main() {
     return 0;
 }
 // argos device registration logic
+// TODO: fix memory leak in argos_run
